@@ -1,0 +1,16 @@
+# Everything the dashboard needs (also on Render):
+#   pip install -r requirements.txt -r requirements-dashboard.txt
+fastapi>=0.110
+uvicorn>=0.27
+httpx>=0.27
+pandas>=2.0
+pydantic>=2.0
+psycopg2-binary>=2.9
+python-dotenv>=1.0
+# Document reading (documents/ocr.py). Photos and scanned PDFs also need the Tesseract program
+# (the Dockerfile installs it; on Windows see RUN_STEPS.md).
+pdfplumber>=0.11
+pytesseract>=0.3.10
+opencv-python-headless>=4.8
+numpy>=1.26
+Pillow>=10.0

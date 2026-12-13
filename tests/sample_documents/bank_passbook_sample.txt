@@ -1,0 +1,7 @@
+SAMPLE - NOT A REAL DOCUMENT
+State Bank of India
+Branch: Muzaffarpur Rural
+IFSC: SBIN0001234
+Customer Name: Ramesh Kumar
+Account No: 31234567890
+Savings Account Passbook
