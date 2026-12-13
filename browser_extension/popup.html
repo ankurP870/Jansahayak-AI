@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <style>
+    body { font-family: Segoe UI, Arial, sans-serif; width: 320px; margin: 0; padding: 14px; color: #0f172a; }
+    h1 { font-size: 15px; margin: 0 0 6px; color: #1d4ed8; }
+    p { font-size: 13px; margin: 6px 0; color: #334155; }
+    .box { background: #f1f5f9; border-radius: 8px; padding: 8px 10px; font-size: 13px; margin: 8px 0; }
+    button { width: 100%; padding: 10px; border: 0; border-radius: 8px; background: #2563eb; color: #fff; font-size: 14px; font-weight: 600; cursor: pointer; margin-top: 6px; }
+    button.secondary { background: #e2e8f0; color: #0f172a; }
+    button:disabled { opacity: .5; cursor: default; }
+    .small { font-size: 11.5px; color: #64748b; }
+  </style>
+</head>
+<body>
+  <h1>JanSahayak AI Autofill</h1>
+  <div class="box" id="who">Loading…</div>
+  <button id="fill">Fill this form</button>
+  <button id="clear" class="secondary">Forget my saved details</button>
+  <p class="small">The extension fills the boxes it recognises and asks you for anything missing.
+    Login, OTP, captcha and the final <b>Submit</b> are always done by you. Check every value before submitting.</p>
+  <script src="popup.js"></script>
+</body>
+</html>

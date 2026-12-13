@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="api-base" content="/api">
+  <title>JanSahayak-AI · Citizen Dashboard</title>
+  <meta name="description" content="Discover Indian government schemes, check eligibility and ask the JanSahayak AI assistant.">
+  <link rel="icon" href="/dashboard-static/img/logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="/dashboard-static/css/app.css">
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <div class="app">
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">JS</div>
+        <div><div class="brand-name">JanSahayak-AI</div><div class="brand-sub">Scheme discovery</div></div>
+      </div>
+      <nav class="nav" id="nav">
+        <div class="nav-label">Explore</div>
+        <a href="#/overview" data-route="overview"><span data-icon="home"></span>Overview</a>
+        <a href="#/search" data-route="search"><span data-icon="search"></span>Search schemes</a>
+        <a href="#/recommendations" data-route="recommendations"><span data-icon="star"></span>Recommendations</a>
+        <div class="nav-label">Tools</div>
+        <a href="#/eligibility" data-route="eligibility"><span data-icon="check"></span>Eligibility checker</a>
+        <a href="#/documents" data-route="documents"><span data-icon="file"></span>Upload documents</a>
+        <a href="#/assistant" data-route="assistant"><span data-icon="chat"></span>AI assistant</a>
+        <a href="#/saved" data-route="saved"><span data-icon="bookmark"></span>Saved schemes <span class="count" id="saved-count">0</span></a>
+      </nav>
+      <div class="sidebar-foot">
+        <div><span class="status-dot" id="db-dot"></span><span id="db-status">Checking database…</span></div>
+        <div style="margin-top:6px"><span class="status-dot" id="ai-dot"></span><span id="ai-status-text">Checking AI…</span></div>
+        <div style="margin-top:10px"><a href="/admin" style="color:#8fa3d6">Admin dashboard →</a></div>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button class="btn btn-ghost btn-icon menu-btn" aria-controls="sidebar" aria-expanded="false" aria-label="Open navigation"><span data-icon="menu"></span></button>
+        <h1 id="page-title">Overview</h1>
+        <div class="spacer"></div>
+        <form id="top-search" role="search" style="display:flex;gap:8px;max-width:340px;width:100%">
+          <label for="top-q" class="sr-only">Search schemes</label>
+          <input id="top-q" class="input" type="search" placeholder="Search schemes…" maxlength="120" autocomplete="off">
+        </form>
+      </header>
+      <main class="content" id="view" tabindex="-1" aria-live="polite"></main>
+    </div>
+  </div>
+  <script src="/dashboard-static/vendor/chart.umd.js"></script>
+  <script src="/dashboard-static/js/common.js"></script>
+  <script src="/dashboard-static/js/citizen.js"></script>
+</body>
+</html>
